@@ -11,7 +11,7 @@ public class numberseries {
         System.out.println("Choose your comedy level:");
         System.out.println("1. Easy Peasy Lemon Squeezy 🍋");
         System.out.println("2. Medium Spicy 🌶️");
-        System.out.println("3. Hard Like My Exams 📚");
+        System.out.println("3. Hard Like an Exams 📚");
         System.out.print("Enter your choice (1/2/3): ");
 
         int choice = sc.nextInt();
